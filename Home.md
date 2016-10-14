@@ -64,7 +64,7 @@ To launch a query visualization, open one of those events and you will notice th
 ![SQL Highlighter](https://cloud.githubusercontent.com/assets/1087437/19378564/17c4a8be-91a2-11e6-895a-1fe4f1d4f6fc.png "Visualizing a query")
 
 To see logical-query events in the logs, you need to launch Tableau with the following Tableau parameter: -DLogDetail=LogicalQueryXML
-```
+
 On Windows do:
 ```
 tableau.exe -DLogDetail=LogicalQueryXML
