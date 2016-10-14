@@ -14,14 +14,14 @@ When TLV refers to the "Beta logs" it refers to the logs in this folder.
 Features
 ---------------
 ### Cross platform
-Tableau Log Viewer is build using Qt. The application works on both Windows and Mac OS X.
+Tableau Log Viewer is built using Qt. The application works on both Windows and Mac OS X.
 
 ![Cross platform](https://cloud.githubusercontent.com/assets/1087437/19378507/eb063928-91a1-11e6-8c60-c3cf8a0ab39d.png "TLV running on Mac OS X and Windows 7")
 
 ### Live Capture
 Monitor the events happening in Tableau as they happen. There are different options to start a live capture:
 - Toggle Live Capture on the current file
-- Enable Live Capture on a entire folder
+- Enable Live Capture on an entire folder
 - Shortcuts to enable live capture on common files and directories under "My Tableau Repository"
 
 ### Recent files
@@ -64,6 +64,7 @@ To launch a query visualization, open one of those events and you will notice th
 ![SQL Highlighter](https://cloud.githubusercontent.com/assets/1087437/19378564/17c4a8be-91a2-11e6-895a-1fe4f1d4f6fc.png "Visualizing a query")
 
 To see logical-query events in the logs, you need to launch Tableau with the following Tableau parameter: -DLogDetail=LogicalQueryXML
+```
 On Windows do:
 ```
 tableau.exe -DLogDetail=LogicalQueryXML
