@@ -6,6 +6,8 @@ Here, you can learn about the features of Tableau Log Viewer (or TLV for short)
 Tableau Desktop stores the logs in the "Logs" subfolder under "My Tableau Repository". Examples:
 - On Windows: C:\Users\<user>\Documents\My Tableau Repository\Logs\
 - On Mac: Example: ~/Documents/My Tableau Repository/Logs
+Tableau Server stores the logs under:
+- On Windows: C:\ProgramData\Tableau\Tableau Server\data\tabsvc\logs\
 
 #### What is the "(beta) log"?
 When using a pre-release or beta version of Tableau, it will use a different folder to store Workbooks, Data sources and Logs. It appears under Documents as "My Tableau Repository (beta)".
@@ -23,6 +25,7 @@ Monitor the events happening in Tableau as they happen. There are different opti
 - Toggle Live Capture on the current file
 - Enable Live Capture on an entire folder
 - Shortcuts to enable live capture on common files and directories under "My Tableau Repository"
+- Drag and drop one or more directories into TLV to start monitoring all text files
 
 ### Recent files
 Keeps track of recently opened files, and allows you to clear the history list.
