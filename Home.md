@@ -6,6 +6,7 @@ Here, you can learn about the features of Tableau Log Viewer (or TLV for short)
 Tableau Desktop stores the logs in the "Logs" subfolder under "My Tableau Repository". Examples:
 - On Windows: C:\Users\<user>\Documents\My Tableau Repository\Logs\
 - On Mac: Example: ~/Documents/My Tableau Repository/Logs
+
 Tableau Server stores the logs under:
 - On Windows: C:\ProgramData\Tableau\Tableau Server\data\tabsvc\logs\
 
